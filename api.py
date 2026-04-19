@@ -27,6 +27,7 @@ def predict():
         priority = "Low"
 
     return jsonify({
+        "complaint": complaint, 
         "category": prediction,
         "sentiment": sentiment_score,
         "priority": priority
